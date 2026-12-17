@@ -192,6 +192,7 @@ Footprint a target's domains, subdomains, DNS, certificates and tech stack from 
 | [alterx](https://github.com/projectdiscovery/alterx) | 1k | Go | Pattern-based subdomain wordlist/permutation generator for active enumeration. |
 | [Hurricane Electric BGP Toolkit](https://bgp.he.net) | n/a | Web | Web portal for ASN, BGP prefix, peering, and reverse-IP intelligence lookups. |
 | [RapidDNS](https://rapiddns.io) | n/a | Web | Free DNS query service for reverse-IP, subdomain, and shared-host lookups. |
+| [lookalike-variants](https://github.com/impostro/lookalike-variants) | 0 | Python | MIT CLI (zero dependencies) that generates typo, homoglyph and combosquat variants of a domain, with an optional DNS-only --resolve check and JSON output for brand-protection triage. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
