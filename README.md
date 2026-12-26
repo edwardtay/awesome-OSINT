@@ -115,6 +115,7 @@ Pivot a username, real name or handle into a person's accounts and public-record
 | [That'sThem](https://thatsthem.com) | n/a | Web | Free people search with reverse email/phone/address lookups. |
 | [Spokeo](https://www.spokeo.com) | n/a | Web | People search aggregating 12B+ records by name, phone, email, or address. |
 | [Predicta Search](https://www.predictasearch.com) | n/a | Web | Reverse email/phone/username/name lookup to 100+ social profiles. |
+| [UserSearch](https://usersearch.com/) | n/a | Web | Commercial username, email and phone research with integrated premium sources; some username checks need no account, full access requires an account, and premium data is paid. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
